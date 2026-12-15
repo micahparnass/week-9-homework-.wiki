@@ -1,0 +1,5 @@
+https://micahparnass.github.io/week9hw2/
+
+For this week, I made a form-based username generator inspired by the types of funny fantasy/videogame sites I was looking at when I was a kid. I also designed this site to be a possible addition to my final site, which will be an expansion of my midterm. Part of the project "Dogweasealrabbiteagle" is the idea that there's poetry in name creation, both in graffiti and usernames. This username generator would welcome users to the site, preparing them to experience the rest of the site by bestowing them with a username, which will aid them in their experience (kind of like assigning someone a character). 
+
+Another part of this site is that no matter what the user inputs into the form, the username that's generated will always be "Eaglespider58." I remember this got a few laughs in class, but I was pissed because I didn't think it was such a good idea. However, when I revisited the site to update the field notes, I totally fell for the trick, and it cracked me up. 
